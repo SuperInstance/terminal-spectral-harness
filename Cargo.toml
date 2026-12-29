@@ -3,6 +3,14 @@ name = "terminal-spectral-harness"
 version = "0.1.0"
 edition = "2021"
 
+license = "MIT"
+description = "terminal-spectral-harness — a SuperInstance mathematics crate"
+repository = "https://github.com/SuperInstance/terminal-spectral-harness"
+homepage = "https://github.com/SuperInstance/terminal-spectral-harness"
+documentation = "https://docs.rs/terminal-spectral-harness"
+readme = "README.md"
+keywords = ["terminal", "spectral", "harness", "mathematics", "rust"]
+categories = ["mathematics", "science"]
 [dependencies]
 spectral-graph-agent = { git = "https://github.com/SuperInstance/spectral-graph-agent-rs" }
 nalgebra = "0.33"
